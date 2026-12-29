@@ -1,7 +1,6 @@
 # PREDICTIVE MODELING OF BANK TERM DEPOSIT SUBSCRIPTIONS
 
-[![Aegis ML CI Pipeline](https://github.com/adityashirsatrao007/bank-marketing-term-deposit-prediction/actions/workflows/ci.yml/badge.svg)](https://github.com/adityashirsatrao007/bank-marketing-term-deposit-prediction/actions)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![Aegis ML CI Pipeline](https://github.com/adityashirsatrao007/bank-marketing-ml-case-study/actions/workflows/ci.yml/badge.svg)](https://github.com/adityashirsatrao007/bank-marketing-ml-case-study/actions)
 [![Python Version](https://img.shields.io/badge/Python-3.8%2B-green.svg)](https://python.org)
 
 ---
@@ -13,10 +12,10 @@
 * **Project Type**: Research Case Study submitted in partial fulfillment for the award of B.Tech Degree in AI & DS
 
 #### 👥 Project Team & Credits
-1. **Aditya V. Shirsatrao** (TY AI&DS, Roll 28) - **Project Lead**
-2. **Viha V. Hibare** (TY AI&DS, Roll 27) - **Data Scientist**
-3. **Shravani B. Umbarje** (TY AI&DS, Roll 73) - **ML Engineer**
-4. **Pratik Patange** (TY AI&DS, Roll 55) - **Evaluation Analyst**
+1. **Aditya V. Shirsatrao** (TY AI&DS) - **Project Lead**
+2. **Viha V. Hibare** (TY AI&DS) - **Data Scientist**
+3. **Shravani B. Umbarje** (TY AI&DS) - **ML Engineer**
+4. **Pratik Patange** (TY AI&DS) - **Evaluation Analyst**
 
 ---
 
@@ -78,8 +77,8 @@ The models are trained and benchmarked on the test partition. Random Forest and 
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/adityashirsatrao007/bank-marketing-term-deposit-prediction.git
-cd bank-marketing-term-deposit-prediction
+git clone https://github.com/adityashirsatrao007/bank-marketing-ml-case-study.git
+cd bank-marketing-ml-case-study
 ```
 
 ### 2. Install dependencies
